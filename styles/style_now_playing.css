@@ -59,6 +59,13 @@
     padding: 12px 0;
 }
 
+#now-playing-container-wrapper .now-playing-info-item {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: baseline;
+    gap: 4px;
+}
+
 .now-playing-info-text,
 .now-playing-info-title {
     display: flex;
@@ -68,4 +75,15 @@
     font-size: 20px;
     letter-spacing: 2px;
     line-height: 1.2;
+}
+
+#now-playing-container-wrapper .now-playing-info-title {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+#now-playing-container-wrapper .now-playing-info-item .now-playing-info-text {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
 }
